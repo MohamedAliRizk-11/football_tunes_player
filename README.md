@@ -1,6 +1,6 @@
 # Football Tunes Player ⚽
 
-A simple Flutter application that brings back the classic sounds and nostalgic themes of football video games. Enjoy iconic tunes from PES, FIFA, and major football tournaments with a single tap.
+A simple Flutter application that brings back the classic sounds and nostalgic themes of football video games. Enjoy iconic tunes from PES, FIFA, and major football tournaments with a single tap
 
 ## App Preview
 
@@ -70,4 +70,4 @@ football_tunes_player/
 
 ## Purpose
 
-This project was created to practice Flutter development, build a simple audio player, and explore asset management and audio playback in Dart
+This project was created to practice Flutter development, build a simple audio player, and explore asset management and audio playback in Dart.
